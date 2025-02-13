@@ -1,0 +1,12 @@
+#Directories
+**/~/
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.idea/
+outputs/
+track/
+/datasets/ 
+/results
+Pipfile
+Pipfile.lock
+

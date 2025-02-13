@@ -1,0 +1,13 @@
+tensorflow==2.16.1
+numpy
+scipy
+tensorflow-probability
+tf_keras
+tensorflow_datasets
+scikit-image
+scikit-learn
+matplotlib
+python-mnist
+seaborn
+pdf2image
+reportlab
