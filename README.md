@@ -1,8 +1,8 @@
 # Probabilistic Prototype-Based Self-Explainable Neural Networks (Prob-PSENNs)
 
-This repository contains the official implementation of the paper _Uncertainty-Aware Explanations Through Probabilistic Self-Explainable Neural Networks_. [ArXiv Preprint](https://arxiv.org/abs/2403.13740)
+This repository contains the official implementation of the paper _Uncertainty-Aware Explanations Through Probabilistic Self-Explainable Neural Networks_.
 
-![Overview of the introduced approach.](img/overview.svg)
+![Overview of the introduced approach.](img/overview.png)
 
 ## Setup
 
